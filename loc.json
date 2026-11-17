@@ -1,0 +1,14 @@
+[
+	{
+    "FileName": "Mods\\Core\\MechEngineer\\Localization\\Localization.json",
+    "Loc": {
+      "ME.OverrideDescriptions.BonusDescriptionsDescriptionTemplate": "特性"
+    }
+  },
+  {
+    "FileName": "Mods\\Core\\CustomAmmoCategories\\Localization\\CAC\\Localization.json",
+    "Loc": {
+      "CAC.Unjammed": "解除卡壳"
+    }
+  }
+]
